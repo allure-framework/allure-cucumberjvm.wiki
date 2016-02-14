@@ -5,6 +5,7 @@ Since version 1.5 you should follow next mandatory points:
   ** You should never change forkCount=1 and reuseForks=true parameters!
 
 Sample configuration:
+````
     <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-surefire-plugin</artifactId>
@@ -38,3 +39,4 @@ Sample configuration:
                 </dependency>
         </dependencies>
     </plugin>
+````
