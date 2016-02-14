@@ -38,4 +38,3 @@ Sample configuration:
                 </dependency>
         </dependencies>
     </plugin>
-```
