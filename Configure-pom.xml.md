@@ -1,4 +1,4 @@
-Since version 1.5 you should follow next mandatory points:
+Since version 1.6 you should follow next mandatory points:
 * Use Junit>=4.12
 * Use maven-surefire-plugin 2.18.1 version only.
 * Setup parallel execution even if you do not use it (in this case just set threadCount to 1).
